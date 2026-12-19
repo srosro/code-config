@@ -69,7 +69,7 @@ Only keep a semantic learning when the better move would remove a future operato
 Route each surviving learning to one owner:
 
 - project-specific behavior → the nearest applicable repository `AGENTS.md`;
-- cross-project personal engineering behavior → `codex/AGENTS.md` in code-config;
+- cross-project engineering behavior → `CLAUDE.md` in `plow-pbc/kitchen-agents` (code-config is deprecated);
 - a repeatable multi-step capability → a focused skill under `codex/skills/`;
 - a correction to an existing workflow → that workflow's skill.
 

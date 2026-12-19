@@ -62,10 +62,9 @@
   Run `hostname` first and never SSH to the current host. The canonical map is
   `~/services/kitchen/src/claude_kitchen/tc/lib/fleet.sh` (kitchen's `tc`), reading the private host table; keep that table current.
 - Operator fleet and agent stewardship live in `~/.codex/OPERATOR.md` (installed by code-config-private); read it before any task that touches a local or Hermes agent, a fleet host, a deploy, or any fleet-wide agent operation - including aggregate requests such as "update all agents".
-- When `$cleanup` finds a cross-repository personal-config learning, use the
-  session's slot number with `tc claim code-config <branch> <slot>` to
-  atomically claim the matching sibling. Never omit the exact slot, claim a
-  different free slot, or edit the deployed clone.
+- When `$cleanup` finds a cross-repository learning, it goes to
+  `plow-pbc/kitchen-agents` (code-config is deprecated): claim a checkout with
+  `tc claim kitchen-agents <branch>`, never the deployed clone.
 
 ## Pull requests and convergence
 
