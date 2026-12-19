@@ -1,5 +1,9 @@
 # code-config
 
+> **Deprecated.** This repo is being retired in favor of
+> [plow-pbc/kitchen-agents](https://github.com/plow-pbc/kitchen-agents) (private), which now holds
+> the general agent rules. Add no new rules here; each rule moves there the next time it is touched.
+
 One engineer's personal engineering config for Claude Code and Codex: global
 rules, skills, hooks, and a fleet tmux/checkout CLI. MIT-licensed and published
 so others can borrow pieces; it is opinionated, not a framework. See
