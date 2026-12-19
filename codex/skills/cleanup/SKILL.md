@@ -69,7 +69,7 @@ Only keep a semantic learning when the better move would remove a future operato
 Route each surviving learning to one owner:
 
 - project-specific behavior → the nearest applicable repository `AGENTS.md`;
-- cross-project personal engineering behavior → `codex/AGENTS.md` in code-config;
+- cross-project engineering behavior → `CLAUDE.md` in `plow-pbc/kitchen-agents` (code-config is deprecated);
 - a repeatable multi-step capability → a focused skill under `codex/skills/`;
 - a correction to an existing workflow → that workflow's skill.
 
@@ -77,7 +77,7 @@ Prefer deleting, merging, or sharpening an existing instruction over adding anot
 
 ## Implement and converge
 
-Issue reconciliation is tracker maintenance, not permission to fix every issue. For instruction, skill, or ranking changes, work in the current checkout when it owns the target. For a cross-repository code-config change, derive the current checkout's numeric slot and atomically claim the matching sibling with `tc claim code-config <branch> <slot>`; never omit the exact slot, claim another slot, or edit the deployed `~/services/code-config` clone. If that claim fails, stop rather than moving the work to a different slot.
+Issue reconciliation is tracker maintenance, not permission to fix every issue. For instruction, skill, or ranking changes, work in the current checkout when it owns the target. For a cross-repository rule, derive the current checkout's numeric slot and atomically claim the matching kitchen-agents sibling with `tc claim kitchen-agents <branch> <slot>`; never omit the exact slot, claim another slot, or edit the deployed `~/services/kitchen-agents` clone. If that claim fails, stop rather than moving the work to a different slot.
 
 Use a feature branch and the repository's canonical gate. Keep the semantic diff smaller than the behavior captured. Commit explicit paths, push, and open a pull request, then route it by change type:
 
