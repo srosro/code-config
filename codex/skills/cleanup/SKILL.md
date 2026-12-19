@@ -77,7 +77,7 @@ Prefer deleting, merging, or sharpening an existing instruction over adding anot
 
 ## Implement and converge
 
-Issue reconciliation is tracker maintenance, not permission to fix every issue. For instruction, skill, or ranking changes, work in the current checkout when it owns the target. For a cross-repository code-config change, derive the current checkout's numeric slot and atomically claim the matching sibling with `tc claim code-config <branch> <slot>`; never omit the exact slot, claim another slot, or edit the deployed `~/services/code-config` clone. If that claim fails, stop rather than moving the work to a different slot.
+Issue reconciliation is tracker maintenance, not permission to fix every issue. For instruction, skill, or ranking changes, work in the current checkout when it owns the target. For a cross-repository rule, claim a kitchen-agents checkout with `tc claim kitchen-agents <branch>`; never edit the deployed `~/services/kitchen-agents` clone.
 
 Use a feature branch and the repository's canonical gate. Keep the semantic diff smaller than the behavior captured. Commit explicit paths, push, and open a pull request, then route it by change type:
 
