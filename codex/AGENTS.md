@@ -64,7 +64,8 @@
 - Operator fleet and agent stewardship live in `~/.codex/OPERATOR.md` (installed by code-config-private); read it before any task that touches a local or Hermes agent, a fleet host, a deploy, or any fleet-wide agent operation - including aggregate requests such as "update all agents".
 - When `$cleanup` finds a cross-repository learning, it goes to
   `plow-pbc/kitchen-agents` (code-config is deprecated): claim a checkout with
-  `tc claim kitchen-agents <branch>`, never the deployed clone.
+  `tc claim kitchen-agents <branch> <slot>` with the session's exact slot,
+  never another slot or the deployed clone.
 
 ## Pull requests and convergence
 
