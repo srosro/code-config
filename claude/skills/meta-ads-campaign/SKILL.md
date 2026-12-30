@@ -7,7 +7,7 @@ description: Use when setting up, reviewing or scaling a Meta (Facebook/Instagra
 
 Interview → draft the spec → hand to `meta-ads-api` to build it **paused** → report the Ads Manager link and stop.
 
-This skill holds the judgment and issues no API calls. The `meta-ads-api` skill owns the mechanism and ships from the `meta-ads-setup` repo's seed, not from here — **if it isn't installed, say so and stop.** Never hand-roll Graph API calls; that discards the paused-by-default guarantee everything below rests on.
+This skill holds the judgment and issues no API calls. Use the `meta-ads-api` skill from `meta_ads/skills/meta-ads-api/` in the experiment runner's checkout. **If it isn't installed, say so and stop.** Never hand-roll Graph API calls; that discards the paused-by-default guarantee everything below rests on.
 
 It runs in reverse too, judging live results against the same three tests: is the destination instrumented, is the ad set out of learning, is the sample big enough to act on.
 
